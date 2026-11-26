@@ -95,7 +95,7 @@ MonoBehaviour:
   TargetOffset: {x: 0, y: 0, z: 0}
   TrackerSettings:
     BindingMode: 4
-    PositionDamping: {x: 2, y: 2, z: 2}
+    PositionDamping: {x: 0.5, y: 0.5, z: 0.5}
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
@@ -222,7 +222,7 @@ MonoBehaviour:
       Enabled: 1
       Input:
         InputAction: {fileID: -2009304342025031296, guid: 6c46482302e326349a7b316bd84f67b6, type: 3}
-        Gain: 3
+        Gain: -3
         CancelDeltaTime: 0
       InputValue: 0
       Driver:

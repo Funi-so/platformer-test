@@ -47,4 +47,9 @@ public class ResetEnvState : EnvironmentInteractionState
     public override void OnTriggerExit(Collider other)
     {
     }
+
+    public override bool Event(string message)
+    {
+        throw new System.NotImplementedException();
+    }
 }

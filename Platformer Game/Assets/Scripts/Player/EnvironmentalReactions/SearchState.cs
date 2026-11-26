@@ -42,4 +42,9 @@ public class SearchEnvState: EnvironmentInteractionState
     {
         ResetIKTargetPositionTracking(other);
     }
+
+    public override bool Event(string message)
+    {
+        throw new System.NotImplementedException();
+    }
 }

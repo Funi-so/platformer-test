@@ -11,6 +11,11 @@ public class AirborneMovState : MovementState
         //Debug.Log("enter airborne");
     }
 
+    public override bool Event(string message)
+    {
+        throw new System.NotImplementedException();
+    }
+
     public override void ExitState()
     {
         MovementContext.animator.SetBool("Grounded", true);

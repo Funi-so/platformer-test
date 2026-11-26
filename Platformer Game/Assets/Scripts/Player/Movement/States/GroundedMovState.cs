@@ -1,3 +1,4 @@
+using Unity.Cinemachine;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -30,6 +31,11 @@ public class GroundedMovState : MovementState
         }
 
         // TODO "soft landing" logic
+    }
+
+    public override bool Event(string message)
+    {
+        throw new System.NotImplementedException();
     }
 
     public override void ExitState()
@@ -106,9 +112,10 @@ public class GroundedMovState : MovementState
         //Debug.Log("velocity " + MovementContext.noor.GetVelocity());
         //Debug.Log("delta " + Time.deltaTime);
 
-        // wall reaction
+        // walls
         Vector3 midNoor = MovementContext.noor.transform.position + Vector3.up * 0.9f;
-        Collider[] walls = Physics.OverlapSphere(midNoor,0.6f, MovementContext.noor.GetCollisionLayers());
+        Collider[] walls = Physics.OverlapSphere(midNoor,0.75f, MovementContext.noor.GetCollisionLayers());
+        Vector3 normal;
 
         if(walls.Length > 0)
         {
@@ -117,17 +124,26 @@ public class GroundedMovState : MovementState
             foreach(Collider wall in walls)
             {
                 Vector3 point = Physics.ClosestPoint(midNoor, wall, wall.transform.position, wall.transform.rotation);
-                if((point - midNoor).sqrMagnitude < (closestPoint - midNoor).sqrMagnitude)
+                normal = midNoor - point;
+                float distance = normal.sqrMagnitude;
+                if(distance <= 0.4f && Vector3.Dot(MovementContext.noor.GetVelocity(), normal) <= 0)
+                {
+                    MovementContext.noor.SetVelocity(MovementContext.noor.GetVelocity().ProjectOntoPlane(normal));
+                    MovementContext.noor.transform.position += (normal.normalized * 0.4f) - normal;
+                }
+
+                if(distance < (closestPoint - midNoor).sqrMagnitude)
                 {
                     closestPoint = point;
                 }
             }
-            Vector3 normal = midNoor - closestPoint;
+            normal = midNoor - closestPoint;
             Debug.DrawRay(closestPoint, normal, Color.darkOrange);
             
-            MovementContext.noor.SetVelocity(MovementContext.noor.GetVelocity() + normal);
+            // react to wall
+            
+            MovementContext.noor.SetVelocity(MovementContext.noor.GetVelocity().ProjectOntoPlane(Vector3.up));
         }
-
 
         if(MovementContext.noor.GetVelocity().magnitude <= 0.001) return;
 

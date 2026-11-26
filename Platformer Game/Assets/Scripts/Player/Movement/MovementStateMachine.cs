@@ -33,4 +33,6 @@ public class MovementStateMachine : BaseStateMachine<MovementStateMachine.Moveme
         States.Add(MovementStates.Jumping, new JumpingMovState(MovementStates.Jumping));
         States.Add(MovementStates.Airborne, new AirborneMovState(MovementStates.Airborne));
     }
+
+    
 }

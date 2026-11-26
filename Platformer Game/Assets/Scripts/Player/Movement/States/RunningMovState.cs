@@ -1,3 +1,4 @@
+using Unity.Cinemachine;
 using UnityEngine;
 
 public class RunningMovState : MovementState
@@ -28,6 +29,11 @@ public class RunningMovState : MovementState
         }
 
         // TODO "soft landing" logic
+    }
+
+    public override bool Event(string message)
+    {
+        throw new System.NotImplementedException();
     }
 
     public override void ExitState()
@@ -103,15 +109,49 @@ public class RunningMovState : MovementState
         MovementContext.animator.SetBool("Grounded", true);
         // velocity change
         currVel += MovementContext.noor.GroundAcceleration*0.5f * Vector3.Dot(MovementContext.noor.GetVelocity(), worldInput) * Time.deltaTime;
-
-        // velocity set
-        MovementContext.noor.SetVelocity(
-                MovementContext.noor.transform.forward * (currVel)
-        );
         
+        // velocity set
         if(currVel >= MovementContext.noor.MaxRunSpeed)
         {
             MovementContext.noor.SetVelocity(MovementContext.noor.transform.forward * MovementContext.noor.MaxRunSpeed);
+        }else{
+            MovementContext.noor.SetVelocity(MovementContext.noor.transform.forward * currVel);
+        }
+
+        // wall detection
+        Vector3 midNoor = MovementContext.noor.transform.position + Vector3.up * 1f;
+        Collider[] walls = Physics.OverlapSphere(midNoor,0.8f, MovementContext.noor.GetCollisionLayers());
+        Vector3 normal;
+
+        if(walls.Length > 0)
+        {
+            // get closest wall
+            foreach(Collider wall in walls)
+            {
+                Vector3 point = Physics.ClosestPoint(midNoor, wall, wall.transform.position, wall.transform.rotation);
+                normal = midNoor - point;
+                float distance = normal.sqrMagnitude;
+                if(distance <= 0.4f && Vector3.Dot(MovementContext.noor.GetVelocity(), normal) <= 0)
+                {
+                    MovementContext.noor.SetVelocity(Vector3.zero);
+                }
+            }
+
+            RaycastHit hit;
+
+            if(Physics.SphereCast(midNoor, 0.6f, MovementContext.noor.transform.forward *2f, out hit, MovementContext.noor.GetCollisionLayers()))
+            {
+                if(Physics.Raycast(midNoor, MovementContext.noor.transform.forward *2.6f))
+                {
+                    MovementContext.noor.SetVelocity(MovementContext.noor.GetVelocity() - MovementContext.noor.GetVelocity() * 5 * Time.deltaTime);
+                }
+                else
+                {
+                    int dir = Vector3.SignedAngle(MovementContext.noor.transform.forward, hit.point - midNoor, Vector3.up) > 0? 1:-1;
+                    
+                    MovementContext.noor.transform.Rotate(0, dir * 30 * Time.deltaTime, 0, Space.World);
+                }
+            }
         }
 
         MovementContext.noor.transform.Translate(MovementContext.noor.GetVelocity() * Time.deltaTime, Space.World);
