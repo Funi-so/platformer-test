@@ -8,6 +8,7 @@ public class JumpingMovState : MovementState
     {
         
     }
+
     public override void EnterState()
     {
         trigger = false;
@@ -15,9 +16,9 @@ public class JumpingMovState : MovementState
             runningJump = true;
         }
         else {
-            runningJump=false;
+            runningJump = false;
         }
-
+        
         MovementContext.jumpBuffer = false;
         MovementContext.animator.SetBool("Grounded", false);
         MovementContext.animator.SetBool("Running Jump", runningJump);
@@ -28,6 +29,7 @@ public class JumpingMovState : MovementState
 
     public override void ExitState()
     {
+
     }
 
     public override MovementStateMachine.MovementStates GetNextState()
@@ -39,8 +41,13 @@ public class JumpingMovState : MovementState
         else
         {
             if(!runningJump){
-                MovementContext.noor.SetVelocity(MovementContext.noor.transform.forward * MovementContext.noor.MaxWalkSpeed*0.5f
-                        + Vector3.up*6);
+                if(MovementContext.noor.GetVelocity().sqrMagnitude < 0.2f)
+                {
+                    MovementContext.noor.SetVelocity(Vector3.up * 6);
+                }else{
+                    MovementContext.noor.SetVelocity(MovementContext.noor.transform.forward * MovementContext.noor.MaxWalkSpeed*0.5f
+                            + Vector3.up*6);
+                }
             }
             else
             {
@@ -61,19 +68,19 @@ public class JumpingMovState : MovementState
                     - MovementContext.noor.GroundStopping * Time.deltaTime)
             );
         */
-        MovementContext.noor.transform.Translate(MovementContext.noor.GetVelocity()*0.5f * Time.deltaTime, Space.World);
+        MovementContext.noor.transform.Translate(MovementContext.noor.GetVelocity() * Time.deltaTime, Space.World);
     }
 
     public override bool Event(string message)
     {
-        if (message == "jump")
+        switch (message)
         {
-            trigger = true;
-            return true;
-        }
-        else
-        {
-            return false;
+            case "jump":
+                trigger = true;
+                return true;
+
+            default:
+                return false;
         }
     }
 }

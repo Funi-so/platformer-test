@@ -118480,8 +118480,8 @@ AnimationClip:
   m_HasMotionFloatCurves: 1
   m_Events:
   - time: 0.16666667
-    functionName: PassEvent
-    data: jump
+    functionName: AnimationJumpEvent
+    data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
     intParameter: 0

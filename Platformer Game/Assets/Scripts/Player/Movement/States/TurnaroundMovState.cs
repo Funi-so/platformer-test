@@ -12,11 +12,6 @@ public class TurnaroundMovState : MovementState
         throw new System.NotImplementedException();
     }
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
-
     public override void ExitState()
     {
         throw new System.NotImplementedException();

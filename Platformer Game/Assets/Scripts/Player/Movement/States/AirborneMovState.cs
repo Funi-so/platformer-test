@@ -11,10 +11,7 @@ public class AirborneMovState : MovementState
         //Debug.Log("enter airborne");
     }
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
+    
 
     public override void ExitState()
     {
@@ -52,4 +49,5 @@ public class AirborneMovState : MovementState
         MovementContext.noor.transform.Translate(MovementContext.noor.GetVelocity() * Time.deltaTime, Space.World);
         MovementContext.animator.SetFloat("Y Speed", Mathf.Clamp(MovementContext.noor.GetVelocity().y/5,-1,1));
     }
+    
 }

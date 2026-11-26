@@ -33,11 +33,6 @@ public class GroundedMovState : MovementState
         // TODO "soft landing" logic
     }
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
-
     public override void ExitState()
     {
         //Debug.Log("exit grounded");
@@ -81,16 +76,6 @@ public class GroundedMovState : MovementState
 
     public override void UpdateState()
     {
-        // stopping/drag
-        if(MovementContext.inputVector.sqrMagnitude <= 0.001)
-        {
-            MovementContext.noor.SetVelocity(
-                    MovementContext.noor.GetVelocity().normalized 
-                    * Mathf.Max(0, MovementContext.noor.GetVelocity().magnitude 
-                    - MovementContext.noor.GroundStopping * Time.deltaTime)
-            );
-        }
-
         Vector3 forward = MovementContext.camera.transform.forward;
         forward.y = 0;
         forward = forward.normalized;
@@ -101,6 +86,20 @@ public class GroundedMovState : MovementState
                 (forward * MovementContext.inputVector.y);
         
         worldInput = Quaternion.FromToRotation(Vector3.up, MovementContext.groundNormal) * worldInput;
+
+        // stopping
+        if(MovementContext.inputVector.sqrMagnitude <= 0.001)
+        {
+            currVel =
+                    currVel.normalized 
+                    * Mathf.Max(0, currVel.magnitude 
+                    - MovementContext.noor.GroundStopping * Time.deltaTime);
+        }
+        // turning
+        if (Vector3.Dot(worldInput.normalized, currVel.normalized) < 0.8f)
+        {
+            currVel -= Time.deltaTime * currVel;
+        }
 
         MovementContext.noor.SetVelocity(
                 currVel + (worldInput * MovementContext.noor.GroundAcceleration * Time.deltaTime)

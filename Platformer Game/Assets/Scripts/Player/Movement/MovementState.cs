@@ -6,4 +6,8 @@ public abstract class MovementState : BaseState<MovementStateMachine.MovementSta
     {
         
     }
+    public override bool Event(string message)
+    {
+        return false;
+    }
 }

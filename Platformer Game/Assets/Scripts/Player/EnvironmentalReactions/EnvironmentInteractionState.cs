@@ -118,4 +118,9 @@ public abstract class EnvironmentInteractionState : BaseState<EnvironmentInterac
         Vector3 offsetPosition = Context.ClosestPointOnColliderFromShoulder+offset;
         Context.CurrentIKTargetTransform.position = new Vector3(offsetPosition.x, Context.InteractionPointYOffset, offsetPosition.z);
     }
+
+    public override bool Event(string message)
+    {
+        return false;
+    }
 }

@@ -30,12 +30,12 @@ public abstract class BaseStateMachine<StateEnum> : MonoBehaviour where StateEnu
         IsTransitioningState=false;
     }
 
-    private void PassEvent(string message)
+    public void PassEvent(string message)
     {
         bool success =  CurrentState.Event(message);
         if (!success)
         {
-            Debug.LogWarning($"=== Evento de animacao nao recebido pela state machine === \n evento: {message} estado: {CurrentState.StateKey}");
+            //Debug.LogWarning($"=== Evento de animacao nao recebido pela state machine === \n evento: {message} estado: {CurrentState.StateKey}");
         }
     }
 }

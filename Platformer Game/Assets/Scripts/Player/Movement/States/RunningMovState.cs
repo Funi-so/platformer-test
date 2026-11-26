@@ -31,11 +31,6 @@ public class RunningMovState : MovementState
         // TODO "soft landing" logic
     }
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
-
     public override void ExitState()
     {
         //Debug.Log("exit running");
@@ -104,11 +99,10 @@ public class RunningMovState : MovementState
             );
         }
 
-        Debug.Log("vel input dot " + Vector3.Dot(MovementContext.noor.GetVelocity(), worldInput));
 
         MovementContext.animator.SetBool("Grounded", true);
         // velocity change
-        currVel += MovementContext.noor.GroundAcceleration*0.5f * Vector3.Dot(MovementContext.noor.GetVelocity(), worldInput) * Time.deltaTime;
+        currVel += MovementContext.noor.GroundAcceleration*0.5f * Vector3.Dot(MovementContext.noor.GetVelocity().normalized, worldInput.normalized) * Time.deltaTime;
         
         // velocity set
         if(currVel >= MovementContext.noor.MaxRunSpeed)

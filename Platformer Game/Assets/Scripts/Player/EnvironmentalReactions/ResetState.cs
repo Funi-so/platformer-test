@@ -48,8 +48,4 @@ public class ResetEnvState : EnvironmentInteractionState
     {
     }
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
 }

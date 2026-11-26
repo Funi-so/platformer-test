@@ -30,8 +30,4 @@ public class TouchEnvState: EnvironmentInteractionState
     public override void OnTriggerStay(Collider other){ UpdateIKTargetPosition(other);}
     public override void OnTriggerExit(Collider other){ResetIKTargetPositionTracking(other);}
 
-    public override bool Event(string message)
-    {
-        throw new System.NotImplementedException();
-    }
 }
