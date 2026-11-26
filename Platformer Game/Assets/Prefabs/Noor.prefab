@@ -55,38 +55,6 @@ CapsuleCollider:
   m_Height: 0.4
   m_Direction: 1
   m_Center: {x: 0, y: 0.06, z: 0}
---- !u!1 &827725887229742972
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1943526942105187802}
-  m_Layer: 3
-  m_Name: mixamorig:RightToe_End
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1943526942105187802
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 827725887229742972}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.000000007566996, y: -0.00000083679333, z: 0.000000011874362, w: 1}
-  m_LocalPosition: {x: 0.000000003085006, y: 0.042186283, z: 8.1490725e-10}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 902089215992959859}
-  m_Father: {fileID: 7376159745827479577}
-  m_LocalEulerAnglesHint: {x: -0.000001520783, y: -0.000096296324, z: 0.0000014540844}
 --- !u!1 &950403309993370631
 GameObject:
   m_ObjectHideFlags: 0
@@ -193,37 +161,6 @@ MonoBehaviour:
       y: 1
       z: 1
     m_MaintainOffset: 0
---- !u!1 &1001034089236209500
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 902089215992959859}
-  m_Layer: 3
-  m_Name: mixamorig:RightToe_End_end
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &902089215992959859
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1001034089236209500}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0, y: 0.04218639, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1943526942105187802}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1470602157035795667
 GameObject:
   m_ObjectHideFlags: 0
@@ -255,62 +192,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4606456410019398015}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2528254315837382287
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2894567517047230938}
-  - component: {fileID: 375870057962884188}
-  m_Layer: 3
-  m_Name: RightLegIKConstraint
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2894567517047230938
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2528254315837382287}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 444201498753359794}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &375870057962884188
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2528254315837382287}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aeda7bfbf984f2a4da5ab4b8967b115d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.TwoBoneIKConstraint
-  m_Weight: 1
-  m_Data:
-    m_Root: {fileID: 76550799104604360}
-    m_Mid: {fileID: 5843824758171251484}
-    m_Tip: {fileID: 1960856718110971983}
-    m_Target: {fileID: 6370270519127621980}
-    m_Hint: {fileID: 7031129428246314171}
-    m_TargetPositionWeight: 1
-    m_TargetRotationWeight: 1
-    m_HintWeight: 1
-    m_MaintainTargetPositionOffset: 0
-    m_MaintainTargetRotationOffset: 1
 --- !u!1 &2740847551026430106
 GameObject:
   m_ObjectHideFlags: 0
@@ -452,94 +333,6 @@ CapsuleCollider:
   m_Height: 0.5
   m_Direction: 1
   m_Center: {x: 0, y: 0.1, z: 0}
---- !u!1 &3942430795006356721
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 4377162316223355079}
-  m_Layer: 3
-  m_Name: mixamorig:RightFoot
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &4377162316223355079
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3942430795006356721}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.4113208, y: -0.08736227, z: 0.02471135, w: 0.9069578}
-  m_LocalPosition: {x: 0.0000000022118911, y: 0.54399276, z: 0.0000000033178367}
-  m_LocalScale: {x: 1.0000052, y: 0.9999998, z: 0.9999995}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 7376159745827479577}
-  m_Father: {fileID: 5970708177459185329}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &4039553689066297022
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3017933972899143220}
-  - component: {fileID: 3023483075381657072}
-  m_Layer: 3
-  m_Name: LeftLegIKConstraint
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &3017933972899143220
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4039553689066297022}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 444201498753359794}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &3023483075381657072
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4039553689066297022}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aeda7bfbf984f2a4da5ab4b8967b115d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.TwoBoneIKConstraint
-  m_Weight: 1
-  m_Data:
-    m_Root: {fileID: 1683641848702723413}
-    m_Mid: {fileID: 1559853756530787649}
-    m_Tip: {fileID: 3149624734778021988}
-    m_Target: {fileID: 3181828662884417323}
-    m_Hint: {fileID: 644511708223826298}
-    m_TargetPositionWeight: 1
-    m_TargetRotationWeight: 1
-    m_HintWeight: 1
-    m_MaintainTargetPositionOffset: 0
-    m_MaintainTargetRotationOffset: 1
 --- !u!1 &4154305144132372815
 GameObject:
   m_ObjectHideFlags: 0
@@ -736,6 +529,2344 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!1 &4860679199244318110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3254947823030173004}
+  - component: {fileID: 6158700783140285455}
+  - component: {fileID: 1911955447855968729}
+  m_Layer: 3
+  m_Name: rightFoot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3254947823030173004
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4860679199244318110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.07, y: 0.059, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3497813131063607363}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!198 &6158700783140285455
+ParticleSystem:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4860679199244318110}
+  serializedVersion: 8
+  lengthInSec: 1
+  simulationSpeed: 1
+  stopAction: 0
+  cullingMode: 0
+  ringBufferMode: 0
+  ringBufferLoopRange: {x: 0, y: 1}
+  emitterVelocityMode: 1
+  looping: 0
+  prewarm: 0
+  playOnAwake: 0
+  useUnscaledTime: 0
+  autoRandomSeed: 1
+  startDelay:
+    serializedVersion: 3
+    minMaxState: 0
+    scalar: 0
+    minScalar: 0
+    maxCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    minCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  moveWithTransform: 1
+  moveWithCustomTransform: {fileID: 0}
+  scalingMode: 1
+  randomSeed: 0
+  InitialModule:
+    serializedVersion: 3
+    enabled: 1
+    startLifetime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 2
+      minScalar: 5
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSpeed:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 5
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startColor:
+      serializedVersion: 2
+      minMaxState: 2
+      minColor: {r: 0.53400004, g: 0.5083934, b: 0.43425283, a: 0.23921569}
+      maxColor: {r: 0.4641509, g: 0.4299964, b: 0.4299964, a: 0.09019608}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    startSize:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 0.1
+      minScalar: 0.1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSizeY:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSizeZ:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotationX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotationY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotation:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    randomizeRotationDirection: 0
+    gravitySource: 0
+    maxNumParticles: 1000
+    customEmitterVelocity: {x: 0, y: 0, z: 0}
+    size3D: 0
+    rotation3D: 0
+    gravityModifier:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  ShapeModule:
+    serializedVersion: 6
+    enabled: 1
+    type: 0
+    angle: 25
+    length: 5
+    boxThickness: {x: 0, y: 0, z: 0}
+    radiusThickness: 1
+    donutRadius: 0.2
+    m_Position: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0}
+    m_Scale: {x: 1, y: 1, z: 1}
+    placementMode: 0
+    m_MeshMaterialIndex: 0
+    m_MeshNormalOffset: 0
+    m_MeshSpawn:
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    m_Mesh: {fileID: 0}
+    m_MeshRenderer: {fileID: 0}
+    m_SkinnedMeshRenderer: {fileID: 0}
+    m_Sprite: {fileID: 0}
+    m_SpriteRenderer: {fileID: 0}
+    m_UseMeshMaterialIndex: 0
+    m_UseMeshColors: 1
+    alignToDirection: 0
+    m_Texture: {fileID: 0}
+    m_TextureClipChannel: 3
+    m_TextureClipThreshold: 0
+    m_TextureUVChannel: 0
+    m_TextureColorAffectsParticles: 1
+    m_TextureAlphaAffectsParticles: 1
+    m_TextureBilinearFiltering: 0
+    randomDirectionAmount: 0
+    sphericalDirectionAmount: 0
+    randomPositionAmount: 0
+    radius:
+      value: 0.0001
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    arc:
+      value: 180
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  EmissionModule:
+    enabled: 1
+    serializedVersion: 4
+    rateOverTime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 10
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    rateOverDistance:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_BurstCount: 1
+    m_Bursts:
+    - serializedVersion: 2
+      time: 0
+      countCurve:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 10
+        minScalar: 30
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      cycleCount: 1
+      repeatInterval: 0.01
+      probability: 1
+  SizeModule:
+    enabled: 0
+    curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+  RotationModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.7853982
+      minScalar: 0.7853982
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+  ColorModule:
+    enabled: 0
+    gradient:
+      serializedVersion: 2
+      minMaxState: 1
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 0}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+  UVModule:
+    serializedVersion: 2
+    enabled: 0
+    mode: 0
+    timeMode: 0
+    fps: 30
+    frameOverTime:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 0.9999
+      minScalar: 0.9999
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startFrame:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    speedRange: {x: 0, y: 1}
+    tilesX: 1
+    tilesY: 1
+    animationType: 0
+    rowIndex: 0
+    cycles: 1
+    uvChannelMask: -1
+    rowMode: 1
+    sprites:
+    - sprite: {fileID: 0}
+    flipU: 0
+    flipV: 0
+  VelocityModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    radial:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    speedModifier:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    inWorldSpace: 0
+  InheritVelocityModule:
+    enabled: 0
+    m_Mode: 0
+    m_Curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  LifetimeByEmitterSpeedModule:
+    enabled: 0
+    m_Curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: -0.8
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 0.2
+          inSlope: -0.8
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_Range: {x: 0, y: 1}
+  ForceModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    inWorldSpace: 0
+    randomizePerFrame: 0
+  ExternalForcesModule:
+    serializedVersion: 2
+    enabled: 0
+    multiplierCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    influenceFilter: 0
+    influenceMask:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    influenceList: []
+  ClampVelocityModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    magnitude:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxis: 0
+    inWorldSpace: 0
+    multiplyDragByParticleSize: 1
+    multiplyDragByParticleVelocity: 1
+    dampen: 0
+    drag:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  NoiseModule:
+    enabled: 0
+    strength:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    strengthY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    strengthZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+    frequency: 0.5
+    damping: 1
+    octaves: 1
+    octaveMultiplier: 0.5
+    octaveScale: 2
+    quality: 1
+    scrollSpeed:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remap:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapY:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapZ:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapEnabled: 0
+    positionAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    rotationAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    sizeAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  SizeBySpeedModule:
+    enabled: 0
+    curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    range: {x: 0, y: 1}
+    separateAxes: 0
+  RotationBySpeedModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.7853982
+      minScalar: 0.7853982
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+    range: {x: 0, y: 1}
+  ColorBySpeedModule:
+    enabled: 1
+    gradient:
+      serializedVersion: 2
+      minMaxState: 1
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 0}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    range: {x: 1, y: 0}
+  CollisionModule:
+    enabled: 1
+    serializedVersion: 4
+    type: 1
+    collisionMode: 0
+    colliderForce: 0
+    multiplyColliderForceByParticleSize: 0
+    multiplyColliderForceByParticleSpeed: 0
+    multiplyColliderForceByCollisionAngle: 1
+    m_Planes: []
+    m_Dampen:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.1
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_Bounce:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_EnergyLossOnCollision:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    minKillSpeed: 0
+    maxKillSpeed: 10000
+    radiusScale: 1
+    collidesWith:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    maxCollisionShapes: 256
+    quality: 0
+    voxelSize: 0.5
+    collisionMessages: 0
+    collidesWithDynamic: 1
+    interiorCollisions: 0
+  TriggerModule:
+    enabled: 0
+    serializedVersion: 2
+    inside: 1
+    outside: 0
+    enter: 0
+    exit: 0
+    colliderQueryMode: 0
+    radiusScale: 1
+    primitives: []
+  SubModule:
+    serializedVersion: 2
+    enabled: 0
+    subEmitters:
+    - serializedVersion: 3
+      emitter: {fileID: 0}
+      type: 0
+      properties: 0
+      emitProbability: 1
+  LightsModule:
+    enabled: 0
+    ratio: 0
+    light: {fileID: 0}
+    randomDistribution: 1
+    color: 1
+    range: 1
+    intensity: 1
+    rangeCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    intensityCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    maxLights: 20
+  TrailModule:
+    enabled: 0
+    mode: 0
+    ratio: 1
+    lifetime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    minVertexDistance: 0.2
+    textureMode: 0
+    textureScale: {x: 1, y: 1}
+    ribbonCount: 1
+    shadowBias: 0.5
+    worldSpace: 0
+    dieWithParticles: 1
+    sizeAffectsWidth: 1
+    sizeAffectsLifetime: 0
+    inheritParticleColor: 1
+    generateLightingData: 0
+    splitSubEmitterRibbons: 0
+    attachRibbonsToTransform: 0
+    colorOverLifetime:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    widthOverTrail:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    colorOverTrail:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+  CustomDataModule:
+    enabled: 0
+    mode0: 0
+    vectorComponentCount0: 4
+    color0:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    colorLabel0: Color
+    vector0_0:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_0: X
+    vector0_1:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_1: Y
+    vector0_2:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_2: Z
+    vector0_3:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_3: W
+    mode1: 0
+    vectorComponentCount1: 4
+    color1:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    colorLabel1: Color
+    vector1_0:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_0: X
+    vector1_1:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_1: Y
+    vector1_2:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_2: Z
+    vector1_3:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_3: W
+--- !u!199 &1911955447855968729
+ParticleSystemRenderer:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4860679199244318110}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 54b9d4144b9d2194893c926884a28052, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_RenderMode: 0
+  m_MeshDistribution: 0
+  m_SortMode: 0
+  m_MinParticleSize: 0
+  m_MaxParticleSize: 0.5
+  m_CameraVelocityScale: 0
+  m_VelocityScale: 0
+  m_LengthScale: 2
+  m_SortingFudge: 0
+  m_NormalDirection: 1
+  m_ShadowBias: 0
+  m_RenderAlignment: 0
+  m_Pivot: {x: 0, y: 0, z: 0}
+  m_Flip: {x: 0, y: 0, z: 0}
+  m_EnableGPUInstancing: 1
+  m_ApplyActiveColorSpace: 1
+  m_AllowRoll: 1
+  m_FreeformStretching: 0
+  m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
+  m_VertexStreams: 00010304y
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304y
+  m_Mesh: {fileID: 0}
+  m_Mesh1: {fileID: 0}
+  m_Mesh2: {fileID: 0}
+  m_Mesh3: {fileID: 0}
+  m_MeshWeighting: 1
+  m_MeshWeighting1: 1
+  m_MeshWeighting2: 1
+  m_MeshWeighting3: 1
 --- !u!1 &5194657371850173990
 GameObject:
   m_ObjectHideFlags: 0
@@ -791,6 +2922,39 @@ CapsuleCollider:
   m_Height: 0.3
   m_Direction: 1
   m_Center: {x: 0, y: 0.13, z: 0}
+--- !u!1 &5205836959586377191
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3497813131063607363}
+  m_Layer: 3
+  m_Name: Particles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3497813131063607363
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5205836959586377191}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3330633373009941418}
+  - {fileID: 3254947823030173004}
+  m_Father: {fileID: 6591182090036245198}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5338861100817769711
 GameObject:
   m_ObjectHideFlags: 0
@@ -801,7 +2965,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1032294926786536412}
   - component: {fileID: 4739537700888212354}
-  - component: {fileID: 1843319495897124286}
+  - component: {fileID: 6367194235988511279}
   m_Layer: 3
   m_Name: FootIK
   m_TagString: Untagged
@@ -821,8 +2985,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 444201498753359794}
+  m_Children: []
   m_Father: {fileID: 9212139171168274650}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4739537700888212354
@@ -839,7 +3002,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.Rig
   m_Weight: 1
   m_Effectors: []
---- !u!114 &1843319495897124286
+--- !u!114 &6367194235988511279
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -848,39 +3011,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 5338861100817769711}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf07c10aa1a84b247859948b35f0eab4, type: 3}
+  m_Script: {fileID: 11500000, guid: 796b75e345bd64d47a31edd757bd2670, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LifelikeMotion.IKFootPlacement.IKFootPlacement
-  iKConstraints:
-  - {fileID: 3023483075381657072}
-  - {fileID: 375870057962884188}
-  hips: {fileID: 5213645121021978570}
-  raycastHeight: 0.5
-  raycastLength: 1
-  feetPositionOffsetWeight: 1
-  feetRotationOffsetWeight: 1
-  feetPositionOffsetSmoothing: 0.035
-  feetRotationOffsetSmoothing: 0.1
-  bodyPositionOffsetWeight: 1
-  bodyRotationOffsetWeight: 0
-  bodyPositionOffsetSmoothing: 0.035
-  bodyRotationOffsetSmoothing: 0.2
-  invertBodyPositionOffset: 0
-  invertBodyRotationOffset: 0
-  stationaryToWalkSmoothing: 0.2
-  stationaryToRotateSmoothing: 0.06
-  maxStationaryRotationAngle: 60
-  invertAdjustmentDirection: 0
-  drawDebugRay: 1
-  lastStationaryRotation: 0
-  isActive: 1
-  startup: 1
-  jumped: 0
-  isMoving: 1
-  isGrounded: 1
-  animator: {fileID: 237238874242809518}
-  rigBuilder: {fileID: 7736593009517614194}
---- !u!1 &5721081766437620497
+  m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.ChainIKConstraint
+  m_Weight: 1
+  m_Data:
+    m_Root: {fileID: 76550799104604360}
+    m_Tip: {fileID: 1960856718110971983}
+    m_Target: {fileID: 0}
+    m_ChainRotationWeight: 1
+    m_TipRotationWeight: 1
+    m_MaxIterations: 15
+    m_Tolerance: 0.0001
+    m_MaintainTargetPositionOffset: 1
+    m_MaintainTargetRotationOffset: 1
+--- !u!1 &6015954008234171918
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -888,31 +3033,2336 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 444201498753359794}
+  - component: {fileID: 3330633373009941418}
+  - component: {fileID: 9195587671327872910}
+  - component: {fileID: 7178799816329726078}
   m_Layer: 3
-  m_Name: IKConstraints
+  m_Name: leftFoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &444201498753359794
+--- !u!4 &3330633373009941418
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5721081766437620497}
+  m_GameObject: {fileID: 6015954008234171918}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.07, y: 0.059, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 3017933972899143220}
-  - {fileID: 2894567517047230938}
-  m_Father: {fileID: 1032294926786536412}
+  m_Children: []
+  m_Father: {fileID: 3497813131063607363}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!198 &9195587671327872910
+ParticleSystem:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6015954008234171918}
+  serializedVersion: 8
+  lengthInSec: 1
+  simulationSpeed: 1
+  stopAction: 0
+  cullingMode: 0
+  ringBufferMode: 0
+  ringBufferLoopRange: {x: 0, y: 1}
+  emitterVelocityMode: 1
+  looping: 0
+  prewarm: 0
+  playOnAwake: 0
+  useUnscaledTime: 0
+  autoRandomSeed: 1
+  startDelay:
+    serializedVersion: 3
+    minMaxState: 0
+    scalar: 0
+    minScalar: 0
+    maxCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    minCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  moveWithTransform: 1
+  moveWithCustomTransform: {fileID: 0}
+  scalingMode: 1
+  randomSeed: 0
+  InitialModule:
+    serializedVersion: 3
+    enabled: 1
+    startLifetime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 2
+      minScalar: 5
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSpeed:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 5
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startColor:
+      serializedVersion: 2
+      minMaxState: 2
+      minColor: {r: 0.53400004, g: 0.5083934, b: 0.43425283, a: 0.23921569}
+      maxColor: {r: 0.4641509, g: 0.4299964, b: 0.4299964, a: 0.09019608}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    startSize:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 0.1
+      minScalar: 0.1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSizeY:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startSizeZ:
+      serializedVersion: 3
+      minMaxState: 3
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotationX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotationY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startRotation:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    randomizeRotationDirection: 0
+    gravitySource: 0
+    maxNumParticles: 1000
+    customEmitterVelocity: {x: 0, y: 0, z: 0}
+    size3D: 0
+    rotation3D: 0
+    gravityModifier:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  ShapeModule:
+    serializedVersion: 6
+    enabled: 1
+    type: 0
+    angle: 25
+    length: 5
+    boxThickness: {x: 0, y: 0, z: 0}
+    radiusThickness: 1
+    donutRadius: 0.2
+    m_Position: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0}
+    m_Scale: {x: 1, y: 1, z: 1}
+    placementMode: 0
+    m_MeshMaterialIndex: 0
+    m_MeshNormalOffset: 0
+    m_MeshSpawn:
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    m_Mesh: {fileID: 0}
+    m_MeshRenderer: {fileID: 0}
+    m_SkinnedMeshRenderer: {fileID: 0}
+    m_Sprite: {fileID: 0}
+    m_SpriteRenderer: {fileID: 0}
+    m_UseMeshMaterialIndex: 0
+    m_UseMeshColors: 1
+    alignToDirection: 0
+    m_Texture: {fileID: 0}
+    m_TextureClipChannel: 3
+    m_TextureClipThreshold: 0
+    m_TextureUVChannel: 0
+    m_TextureColorAffectsParticles: 1
+    m_TextureAlphaAffectsParticles: 1
+    m_TextureBilinearFiltering: 0
+    randomDirectionAmount: 0
+    sphericalDirectionAmount: 0
+    randomPositionAmount: 0
+    radius:
+      value: 0.0001
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    arc:
+      value: 180
+      mode: 0
+      spread: 0
+      speed:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 1
+        minScalar: 1
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+  EmissionModule:
+    enabled: 1
+    serializedVersion: 4
+    rateOverTime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 10
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    rateOverDistance:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_BurstCount: 1
+    m_Bursts:
+    - serializedVersion: 2
+      time: 0
+      countCurve:
+        serializedVersion: 3
+        minMaxState: 0
+        scalar: 10
+        minScalar: 30
+        maxCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        minCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      cycleCount: 1
+      repeatInterval: 0.01
+      probability: 1
+  SizeModule:
+    enabled: 0
+    curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+  RotationModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.7853982
+      minScalar: 0.7853982
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+  ColorModule:
+    enabled: 0
+    gradient:
+      serializedVersion: 2
+      minMaxState: 1
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 0}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+  UVModule:
+    serializedVersion: 2
+    enabled: 0
+    mode: 0
+    timeMode: 0
+    fps: 30
+    frameOverTime:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 0.9999
+      minScalar: 0.9999
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    startFrame:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    speedRange: {x: 0, y: 1}
+    tilesX: 1
+    tilesY: 1
+    animationType: 0
+    rowIndex: 0
+    cycles: 1
+    uvChannelMask: -1
+    rowMode: 1
+    sprites:
+    - sprite: {fileID: 0}
+    flipU: 0
+    flipV: 0
+  VelocityModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetX:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    orbitalOffsetZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    radial:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    speedModifier:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    inWorldSpace: 0
+  InheritVelocityModule:
+    enabled: 0
+    m_Mode: 0
+    m_Curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  LifetimeByEmitterSpeedModule:
+    enabled: 0
+    m_Curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: -0.8
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 0.2
+          inSlope: -0.8
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_Range: {x: 0, y: 1}
+  ForceModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    inWorldSpace: 0
+    randomizePerFrame: 0
+  ExternalForcesModule:
+    serializedVersion: 2
+    enabled: 0
+    multiplierCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    influenceFilter: 0
+    influenceMask:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    influenceList: []
+  ClampVelocityModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    magnitude:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxis: 0
+    inWorldSpace: 0
+    multiplyDragByParticleSize: 1
+    multiplyDragByParticleVelocity: 1
+    dampen: 0
+    drag:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  NoiseModule:
+    enabled: 0
+    strength:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    strengthY:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    strengthZ:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+    frequency: 0.5
+    damping: 1
+    octaves: 1
+    octaveMultiplier: 0.5
+    octaveScale: 2
+    quality: 1
+    scrollSpeed:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remap:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapY:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapZ:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: -1
+          inSlope: 0
+          outSlope: 2
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 2
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    remapEnabled: 0
+    positionAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    rotationAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    sizeAmount:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  SizeBySpeedModule:
+    enabled: 0
+    curve:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    z:
+      serializedVersion: 3
+      minMaxState: 1
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    range: {x: 0, y: 1}
+    separateAxes: 0
+  RotationBySpeedModule:
+    enabled: 0
+    x:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    y:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    curve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.7853982
+      minScalar: 0.7853982
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    separateAxes: 0
+    range: {x: 0, y: 1}
+  ColorBySpeedModule:
+    enabled: 1
+    gradient:
+      serializedVersion: 2
+      minMaxState: 1
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 0}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: 0
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    range: {x: 1, y: 0}
+  CollisionModule:
+    enabled: 1
+    serializedVersion: 4
+    type: 1
+    collisionMode: 0
+    colliderForce: 0
+    multiplyColliderForceByParticleSize: 0
+    multiplyColliderForceByParticleSpeed: 0
+    multiplyColliderForceByCollisionAngle: 1
+    m_Planes: []
+    m_Dampen:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0.1
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_Bounce:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    m_EnergyLossOnCollision:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    minKillSpeed: 0
+    maxKillSpeed: 10000
+    radiusScale: 1
+    collidesWith:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    maxCollisionShapes: 256
+    quality: 0
+    voxelSize: 0.5
+    collisionMessages: 0
+    collidesWithDynamic: 1
+    interiorCollisions: 0
+  TriggerModule:
+    enabled: 0
+    serializedVersion: 2
+    inside: 1
+    outside: 0
+    enter: 0
+    exit: 0
+    colliderQueryMode: 0
+    radiusScale: 1
+    primitives: []
+  SubModule:
+    serializedVersion: 2
+    enabled: 0
+    subEmitters:
+    - serializedVersion: 3
+      emitter: {fileID: 0}
+      type: 0
+      properties: 0
+      emitProbability: 1
+  LightsModule:
+    enabled: 0
+    ratio: 0
+    light: {fileID: 0}
+    randomDistribution: 1
+    color: 1
+    range: 1
+    intensity: 1
+    rangeCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    intensityCurve:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    maxLights: 20
+  TrailModule:
+    enabled: 0
+    mode: 0
+    ratio: 1
+    lifetime:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    minVertexDistance: 0.2
+    textureMode: 0
+    textureScale: {x: 1, y: 1}
+    ribbonCount: 1
+    shadowBias: 0.5
+    worldSpace: 0
+    dieWithParticles: 1
+    sizeAffectsWidth: 1
+    sizeAffectsLifetime: 0
+    inheritParticleColor: 1
+    generateLightingData: 0
+    splitSubEmitterRibbons: 0
+    attachRibbonsToTransform: 0
+    colorOverLifetime:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    widthOverTrail:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 1
+      minScalar: 1
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    colorOverTrail:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+  CustomDataModule:
+    enabled: 0
+    mode0: 0
+    vectorComponentCount0: 4
+    color0:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    colorLabel0: Color
+    vector0_0:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_0: X
+    vector0_1:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_1: Y
+    vector0_2:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_2: Z
+    vector0_3:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel0_3: W
+    mode1: 0
+    vectorComponentCount1: 4
+    color1:
+      serializedVersion: 2
+      minMaxState: 0
+      minColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      minGradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+    colorLabel1: Color
+    vector1_0:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_0: X
+    vector1_1:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_1: Y
+    vector1_2:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_2: Z
+    vector1_3:
+      serializedVersion: 3
+      minMaxState: 0
+      scalar: 0
+      minScalar: 0
+      maxCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      minCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    vectorLabel1_3: W
+--- !u!199 &7178799816329726078
+ParticleSystemRenderer:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6015954008234171918}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 54b9d4144b9d2194893c926884a28052, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_RenderMode: 0
+  m_MeshDistribution: 0
+  m_SortMode: 0
+  m_MinParticleSize: 0
+  m_MaxParticleSize: 0.5
+  m_CameraVelocityScale: 0
+  m_VelocityScale: 0
+  m_LengthScale: 2
+  m_SortingFudge: 0
+  m_NormalDirection: 1
+  m_ShadowBias: 0
+  m_RenderAlignment: 0
+  m_Pivot: {x: 0, y: 0, z: 0}
+  m_Flip: {x: 0, y: 0, z: 0}
+  m_EnableGPUInstancing: 1
+  m_ApplyActiveColorSpace: 1
+  m_AllowRoll: 1
+  m_FreeformStretching: 0
+  m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
+  m_VertexStreams: 00010304y
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304y
+  m_Mesh: {fileID: 0}
+  m_Mesh1: {fileID: 0}
+  m_Mesh2: {fileID: 0}
+  m_Mesh3: {fileID: 0}
+  m_MeshWeighting: 1
+  m_MeshWeighting1: 1
+  m_MeshWeighting2: 1
+  m_MeshWeighting3: 1
 --- !u!1 &6129957138772257333
 GameObject:
   m_ObjectHideFlags: 0
@@ -968,6 +5418,135 @@ CapsuleCollider:
   m_Height: 0.4
   m_Direction: 0
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &6162176993875929125
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8156603843296578298}
+  - component: {fileID: 2707894469622415789}
+  m_Layer: 3
+  m_Name: Audio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &8156603843296578298
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6162176993875929125}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6591182090036245198}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2707894469622415789
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6162176993875929125}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &6529280968175687383
 GameObject:
   m_ObjectHideFlags: 0
@@ -1047,38 +5626,6 @@ CapsuleCollider:
   m_Height: 0.5
   m_Direction: 1
   m_Center: {x: 0.04, y: 0.24, z: -0.05}
---- !u!1 &7091571475374869696
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5970708177459185329}
-  m_Layer: 3
-  m_Name: mixamorig:RightLeg
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5970708177459185329
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7091571475374869696}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.19607806, y: 0.0000010019959, z: -0.00000021764319, w: 0.9805883}
-  m_LocalPosition: {x: 0.0000000016486865, y: 0.5075519, z: 0.000000022497261}
-  m_LocalScale: {x: 1.0000001, y: 0.9999997, z: 0.99999964}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 4377162316223355079}
-  m_Father: {fileID: 8246138780548299460}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7161266666330201159
 GameObject:
   m_ObjectHideFlags: 0
@@ -1158,38 +5705,6 @@ CapsuleCollider:
   m_Height: 0.5
   m_Direction: 1
   m_Center: {x: -0.04, y: 0.24, z: -0.05}
---- !u!1 &7254046539652431570
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5108823841296830611}
-  m_Layer: 3
-  m_Name: RightThigh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5108823841296830611
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7254046539652431570}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.00059544924, y: 0.0005151489, z: -0.0020540778, w: 0.9999976}
-  m_LocalPosition: {x: -0.0012047465, y: 0.2143416, z: 0.0065614963}
-  m_LocalScale: {x: 0.99999994, y: 1, z: 0.99999994}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 8666319506959313919}
-  m_Father: {fileID: 8246138780548299460}
-  m_LocalEulerAnglesHint: {x: 0.06835415, y: 0.058891494, z: -0.23534514}
 --- !u!1 &7263639040834682860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1384,102 +5899,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7413262228321403055}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &8101876750615361738
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8246138780548299460}
-  m_Layer: 3
-  m_Name: mixamorig:RightUpLeg
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &8246138780548299460
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8101876750615361738}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.00000013597307, y: -0.000000008381901, z: 0.000000004656612, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 5970708177459185329}
-  - {fileID: 5108823841296830611}
-  m_Father: {fileID: 9212139171168274650}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &8106261396441009657
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8666319506959313919}
-  m_Layer: 3
-  m_Name: RightThigh_end
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &8666319506959313919
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8106261396441009657}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0, y: 0.15529388, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 5108823841296830611}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &8256563700149130231
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 7376159745827479577}
-  m_Layer: 3
-  m_Name: mixamorig:RightToeBase
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &7376159745827479577
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8256563700149130231}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.42500722, y: 0.076583944, z: -0.036118146, w: 0.901221}
-  m_LocalPosition: {x: -0.0000000016298145, y: 0.109162554, z: 9.313226e-10}
-  m_LocalScale: {x: 1, y: 0.9999994, z: 0.9999996}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1943526942105187802}
-  m_Father: {fileID: 4377162316223355079}
-  m_LocalEulerAnglesHint: {x: 50.496254, y: 9.714284, z: -0.0002986261}
 --- !u!1 &8428257274666878626
 GameObject:
   m_ObjectHideFlags: 0
@@ -1652,8 +6071,10 @@ GameObject:
   - component: {fileID: 6591182090036245198}
   - component: {fileID: 1211257290083232380}
   - component: {fileID: 7104459544581865030}
-  - component: {fileID: 237238874242809518}
-  - component: {fileID: 7736593009517614194}
+  - component: {fileID: 3628741233656451667}
+  - component: {fileID: 1665918378789830182}
+  - component: {fileID: 4851425494376018202}
+  - component: {fileID: 389422533546854160}
   m_Layer: 3
   m_Name: Noor
   m_TagString: Untagged
@@ -1674,6 +6095,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 8156603843296578298}
+  - {fileID: 3497813131063607363}
   - {fileID: 5708599196073449384}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1689,8 +6112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fbb62e2605bde343a5d7da24fdc8200, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Noor
-  _noorAnimator: {fileID: 237238874242809518}
-  iKFootPlacement: {fileID: 1843319495897124286}
+  _noorAnimator: {fileID: 3628741233656451667}
   IH: {fileID: 11400000, guid: f1a5a86d48c6d5f45b5a2f2415e8f0bd, type: 2}
   <GroundAcceleration>k__BackingField: 4
   <GroundStopping>k__BackingField: 5
@@ -1715,7 +6137,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6347f472da0d91b46b6f467f59eb4854, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementStateMachine
---- !u!95 &237238874242809518
+--- !u!95 &3628741233656451667
 Animator:
   serializedVersion: 7
   m_ObjectHideFlags: 0
@@ -1728,7 +6150,7 @@ Animator:
   m_Controller: {fileID: 9100000, guid: 9bbc9160124a9914786129e184d5ca8b, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
-  m_ApplyRootMotion: 0
+  m_ApplyRootMotion: 1
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
@@ -1737,7 +6159,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &7736593009517614194
+--- !u!114 &1665918378789830182
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1755,6 +6177,234 @@ MonoBehaviour:
   - m_Rig: {fileID: 2582559233696256975}
     m_Active: 1
   m_Effectors: []
+--- !u!114 &4851425494376018202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8967594414949560316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2d8418b0b9634b1892b0268dd9c2743, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.BoneRenderer
+  boneShape: 1
+  drawBones: 1
+  drawTripods: 0
+  boneSize: 1
+  tripodSize: 1
+  boneColor: {r: 0, g: 0, b: 1, a: 0.5}
+  m_Transforms:
+  - {fileID: 5213645121021978570}
+  - {fileID: 3688055800928432652}
+  - {fileID: 469729644889528661}
+  - {fileID: 995469976779620363}
+  - {fileID: 7532240162041872065}
+  - {fileID: 8140586815823777334}
+  - {fileID: 6192660304157651854}
+  - {fileID: 4705509528264350555}
+  - {fileID: 6283814922907161779}
+  - {fileID: 4005984966463490214}
+  - {fileID: 895203069503259933}
+  - {fileID: 4516527396386495201}
+  - {fileID: 1090316890707656223}
+  - {fileID: 2122967675490288797}
+  - {fileID: 8308174642324259928}
+  - {fileID: 7181861352727588316}
+  - {fileID: 6027589689357973853}
+  - {fileID: 9033277635994333272}
+  - {fileID: 3009907907669252128}
+  - {fileID: 6725008967846934628}
+  - {fileID: 3951517392696514467}
+  - {fileID: 5088692511393530244}
+  - {fileID: 4736624162220703330}
+  - {fileID: 2075992344075211114}
+  - {fileID: 1492264653088744835}
+  - {fileID: 7789160151088203283}
+  - {fileID: 617154079759226907}
+  - {fileID: 2936979567296439353}
+  - {fileID: 7223685325327793312}
+  - {fileID: 7347120164006927475}
+  - {fileID: 6169249651350065693}
+  - {fileID: 1586921084471657937}
+  - {fileID: 8984149656554900470}
+  - {fileID: 5324807351209683348}
+  - {fileID: 1906010787995211277}
+  - {fileID: 3367020109933967114}
+  - {fileID: 5921411106258544140}
+  - {fileID: 1251205894119064155}
+  - {fileID: 3697836601588189588}
+  - {fileID: 1447241848717955175}
+  - {fileID: 791923765882180415}
+  - {fileID: 46056399530493604}
+  - {fileID: 4680423609871612916}
+  - {fileID: 153607989643625319}
+  - {fileID: 8621418340362866798}
+  - {fileID: 5316697973548269743}
+  - {fileID: 3612020566155163126}
+  - {fileID: 4650608614332291455}
+  - {fileID: 4098039743782579}
+  - {fileID: 7632188738770545813}
+  - {fileID: 5502285299143332793}
+  - {fileID: 84814107512165290}
+  - {fileID: 1467527226069713431}
+  - {fileID: 8789804244501731462}
+  - {fileID: 4103645618412488163}
+  - {fileID: 3852402672795937668}
+  - {fileID: 9200354215068299200}
+  - {fileID: 6636613797251982914}
+  - {fileID: 5569084624933303831}
+  - {fileID: 342393003455080357}
+  - {fileID: 1401887267963537156}
+  - {fileID: 1858551892591497845}
+  - {fileID: 423171864904948560}
+  - {fileID: 6341722559742497656}
+  - {fileID: 3304416958662425653}
+  - {fileID: 5426676212572024813}
+  - {fileID: 4376332639534090466}
+  - {fileID: 7577983070115609229}
+  - {fileID: 1815571131469463492}
+  - {fileID: 7844120929986046940}
+  - {fileID: 2772473246069592738}
+  - {fileID: 1863032684849551059}
+  - {fileID: 1689831640209110653}
+  - {fileID: 8926374771262898704}
+  - {fileID: 1262905617878434355}
+  - {fileID: 6976682594061567483}
+  - {fileID: 2029902753817766172}
+  - {fileID: 2807957726598112675}
+  - {fileID: 4340763792846340939}
+  - {fileID: 3049651168481856032}
+  - {fileID: 8361799287040805411}
+  - {fileID: 1029538374363047078}
+  - {fileID: 8301478364350199613}
+  - {fileID: 2190128915185067585}
+  - {fileID: 2384212411006610283}
+  - {fileID: 3168425948650605848}
+  - {fileID: 7756960774467258235}
+  - {fileID: 594446547945280598}
+  - {fileID: 6278633218150402164}
+  - {fileID: 785781424809136451}
+  - {fileID: 8682634073733354269}
+  - {fileID: 6281335857272644585}
+  - {fileID: 233134367466621834}
+  - {fileID: 4014349119158346038}
+  - {fileID: 8089833534136170796}
+  - {fileID: 1249653532628956292}
+  - {fileID: 2147964529851241714}
+  - {fileID: 1284248713754257461}
+  - {fileID: 8022575515221878749}
+  - {fileID: 1904178086551444216}
+  - {fileID: 7189205830736871033}
+  - {fileID: 4895765154921626141}
+  - {fileID: 6729048719253092902}
+  - {fileID: 4737446024167996631}
+  - {fileID: 3514699138016757334}
+  - {fileID: 3312008085894830053}
+  - {fileID: 228199473471510290}
+  - {fileID: 2580039293470148709}
+  - {fileID: 679603829385518586}
+  - {fileID: 4509428462341388023}
+  - {fileID: 8885025767116636513}
+  - {fileID: 3523260499186969594}
+  - {fileID: 7282446267586926502}
+  - {fileID: 2949887575649440764}
+  - {fileID: 2457917536252996413}
+  - {fileID: 650439108295547229}
+  - {fileID: 2222839996204802795}
+  - {fileID: 5106671550801060522}
+  - {fileID: 1244902431743274874}
+  - {fileID: 210826175186044806}
+  - {fileID: 5732932042995185849}
+  - {fileID: 4750306635116511851}
+  - {fileID: 2553492538071371689}
+  - {fileID: 5470273663868589584}
+  - {fileID: 7048563675408225010}
+  - {fileID: 5938109816609760834}
+  - {fileID: 2321081847277126058}
+  - {fileID: 5325986207864366462}
+  - {fileID: 1158229522085344157}
+  - {fileID: 7424890023341153981}
+  - {fileID: 602086072072622548}
+  - {fileID: 181818421480269907}
+  - {fileID: 2864712245920432358}
+  - {fileID: 8402140902671586230}
+  - {fileID: 6975767389588626822}
+  - {fileID: 4835967248141914970}
+  - {fileID: 3472485076721854779}
+  - {fileID: 288331544889304811}
+  - {fileID: 3239444604731245214}
+  - {fileID: 1565084897546034319}
+  - {fileID: 4244397974591011987}
+  - {fileID: 8002765919123413054}
+  - {fileID: 7157516382082281964}
+  - {fileID: 7741223023925099952}
+  - {fileID: 5174028365284559013}
+  - {fileID: 8762151938161070188}
+  - {fileID: 145913528301257964}
+  - {fileID: 5131329387369692203}
+  - {fileID: 939622840949123013}
+  - {fileID: 5665053506525595758}
+  - {fileID: 1777797855625215079}
+  - {fileID: 5509897906050816326}
+  - {fileID: 8303598010211377334}
+  - {fileID: 2272593136279528151}
+  - {fileID: 1760844975138166065}
+  - {fileID: 7352405976336719913}
+  - {fileID: 3659480961969772034}
+  - {fileID: 1061175218067194028}
+  - {fileID: 726259083695891256}
+  - {fileID: 4492920913231058374}
+  - {fileID: 6255676745734517834}
+  - {fileID: 7754432635194339846}
+  - {fileID: 2834321399724353611}
+  - {fileID: 4958990354331546797}
+  - {fileID: 5712818668169027992}
+  - {fileID: 533983393990602840}
+  - {fileID: 1483956555465417653}
+  - {fileID: 8405367786903751274}
+  - {fileID: 3789508083594627347}
+  - {fileID: 1683641848702723413}
+  - {fileID: 3764478058528769424}
+  - {fileID: 238741489108140037}
+  - {fileID: 1559853756530787649}
+  - {fileID: 3149624734778021988}
+  - {fileID: 76550799104604360}
+  - {fileID: 2694256493313483379}
+  - {fileID: 6684149507760037008}
+  - {fileID: 5843824758171251484}
+  - {fileID: 1960856718110971983}
+  - {fileID: 2897956404770415069}
+  - {fileID: 1918712403774637475}
+  - {fileID: 5174198256008388208}
+  - {fileID: 7359020190317853660}
+  - {fileID: 5171444137403262658}
+  - {fileID: 4201398104287373189}
+  - {fileID: 5536486213758860976}
+  - {fileID: 4934603505745968524}
+  - {fileID: 2691567861808205336}
+  - {fileID: 8461345169221176542}
+  - {fileID: 644511708223826298}
+  - {fileID: 3181828662884417323}
+  - {fileID: 7031129428246314171}
+  - {fileID: 6370270519127621980}
+--- !u!114 &389422533546854160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8967594414949560316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2642d91db70d9be48995b725f3c89b38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationEventsController
+  _stepClip: {fileID: 0}
+  _stepParticles: {fileID: 0}
+  animator: {fileID: 0}
+  stateM: {fileID: 0}
 --- !u!1001 &8670184345862876977
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4481,9 +9131,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5335086063494788209}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8246138780548299460}
     - targetCorrespondingSourceObject: {fileID: 5439281326146936125, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2784534072743891412}
@@ -4519,9 +9166,54 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 7073854936897578310}
   m_SourcePrefab: {fileID: 100100000, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+--- !u!4 &4098039743782579 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8672843940123849090, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &46056399530493604 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -508609112399337067, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &76550799104604360 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -478129013464115207, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &84814107512165290 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8754996863431310491, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &145913528301257964 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8814895965675531229, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &153607989643625319 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -399950521050207146, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &181818421480269907 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -371726886482802846, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &210826175186044806 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8844981654765086903, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &228199473471510290 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8896883670740924451, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &233134367466621834 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8894306628003144891, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &238741489108140037 stripped
@@ -4532,6 +9224,11 @@ Transform:
 --- !u!4 &288331544889304811 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -264882543241360934, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &342393003455080357 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -246921557987047276, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &406660919465662250 stripped
@@ -4900,9 +9597,69 @@ Cloth:
   - {x: 0.6666667, y: 0.16666667, z: 0.16666667}
   - {x: 0.5, y: 0.5, z: 0}
   m_VirtualParticleIndices: 
+--- !u!4 &423171864904948560 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9047105103551951969, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &469729644889528661 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -83740840172489116, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &533983393990602840 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9168125599972810601, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &594446547945280598 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8101214067528792935, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &602086072072622548 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1150207160801132827, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &617154079759226907 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1098248407967566038, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &644511708223826298 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8116451083788600907, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &650439108295547229 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8166288732697491052, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &679603829385518586 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1063730577912630581, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &726259083695891256 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8234443173420010505, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &785781424809136451 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -957851979062280590, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &791923765882180415 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8264057770850384910, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &939622840949123013 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -767693007191111436, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &995469976779620363 stripped
@@ -4910,9 +9667,89 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -755988930510508230, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1029538374363047078 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -712966170897691753, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1061175218067194028 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8568278081978560413, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1090316890707656223 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -616082930834091730, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1158229522085344157 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1711239056760021844, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1244902431743274874 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1651582379101470645, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1249653532628956292 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1655908502618104907, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1251205894119064155 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1652957847424029334, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1262905617878434355 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7625741295749852418, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1284248713754257461 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7602146400072894212, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1401887267963537156 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7720911057930364981, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1447241848717955175 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1421153469608820906, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1467527226069713431 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1436900595555979994, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1483956555465417653 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7839284973574016132, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1492264653088744835 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1376069096873473358, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1559853756530787649 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1299543562083587472, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1565084897546034319 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7920392302525182910, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1586921084471657937 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1272461609778943264, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1683641848702723413 stripped
@@ -4920,9 +9757,169 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8002845885285747300, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1689831640209110653 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8007912877852596556, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1760844975138166065 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6934815090829654528, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1777797855625215079 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2234155938335239338, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1815571131469463492 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2206593483370671883, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1858551892591497845 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7032451772681878852, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1863032684849551059 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2195367504192636446, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1904178086551444216 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2144186932610697783, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1906010787995211277 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7070981334172924220, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1918712403774637475 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2093597157888054638, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1960856718110971983 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -2061256157682567298, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2029902753817766172 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7239826076705883693, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2075992344075211114 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1973202600735556005, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2122967675490288797 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7288202312763534252, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2147964529851241714 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1901164568287953981, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2190128915185067585 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7365153529358829936, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2222839996204802795 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7389197022510599642, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2272593136279528151 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7483700358848548326, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2321081847277126058 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2854001105438724453, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2384212411006610283 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6432479711878661210, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2457917536252996413 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6507393889746224140, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2553492538071371689 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2648823193542467432, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2580039293470148709 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6601303610151774036, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2691567861808205336 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2519500055377829591, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2694256493313483379 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2508150157918188222, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2772473246069592738 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2437745905583014509, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2807957726598112675 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2403391590392493422, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2834321399724353611 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2375887457429977222, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2864712245920432358 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6886898994874920919, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2897956404770415069 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5793095074080853740, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2936979567296439353 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5805300323103263496, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2949887575649440764 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3412965838030668595, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3009907907669252128 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5879442659068409617, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3049651168481856032 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3314606248791874287, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &3149624734778021988 stripped
@@ -4930,9 +9927,19 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6045829318342702933, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &3168425948650605848 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3194692447599058391, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &3181828662884417323 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -3136037002035687398, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3239444604731245214 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3123669594523243089, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &3245602919074149780 stripped
@@ -5020,9 +10027,39 @@ Cloth:
   - {x: 0.6666667, y: 0.16666667, z: 0.16666667}
   - {x: 0.5, y: 0.5, z: 0}
   m_VirtualParticleIndices: 
+--- !u!4 &3304416958662425653 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3059902313933663484, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &3312008085894830053 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -3052258058224486188, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3367020109933967114 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6262431524708866107, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3472485076721854779 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5215749454578501130, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3514699138016757334 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3993542199058667161, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3612020566155163126 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3858785361365148985, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3659480961969772034 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5376093105232312627, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &3688055800928432652 stripped
@@ -5030,9 +10067,154 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5439281326146936125, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &3697836601588189588 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3817939272320342363, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3764478058528769424 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5506972572892474017, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3789508083594627347 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5532011610151724578, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3852402672795937668 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5558802483600114869, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3951517392696514467 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3565669375828871022, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4005984966463490214 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -3473769944446687337, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4014349119158346038 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5757706956309188103, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4103645618412488163 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4566160415446291758, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4201398104287373189 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4459421348845631308, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4244397974591011987 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4416465798316600414, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4340763792846340939 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4931392191495203962, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4376332639534090466 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4965629671605512147, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4492920913231058374 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5046460944020978423, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4509428462341388023 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4123577679432918586, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4650608614332291455 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4096280446045451854, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4680423609871612916 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4082120263577146565, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4705509528264350555 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4116287061381002346, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4736624162220703330 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5050382165456629421, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4737446024167996631 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5049550345897667610, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4750306635116511851 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4160996265284480346, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4835967248141914970 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4949913186349138837, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4895765154921626141 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4925831050781158100, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4934603505745968524 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4335159976624231101, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4958990354331546797 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4862918043945526372, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5088692511393530244 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4524996506176089781, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5106671550801060522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -4716355119789634149, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5131329387369692203 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4567928057720886042, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5171444137403262658 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4581858136175774195, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5174028365284559013 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4584516928447178644, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5174198256008388208 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4583784122263826753, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &5213645121021978570 stripped
@@ -5040,9 +10222,119 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -5762293993413441285, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &5316697973548269743 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5649174081142165602, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5324807351209683348 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3582378943370675877, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5325986207864366462 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3583487087139981903, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5426676212572024813 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5540056485382995748, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5470273663868589584 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5496363709427025631, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5502285299143332793 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3751117964557286536, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5509897906050816326 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3757612092993894007, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5536486213758860976 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5438340257722494591, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5569084624933303831 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3826918716905494822, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5665053506525595758 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3948810934738560863, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5712818668169027992 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5252695841501589847, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5732932042995185849 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4025613233474869128, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5843824758171251484 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2975684313403694125, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5921411106258544140 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3062371600832186685, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5938109816609760834 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3042966408062814579, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6027589689357973853 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -6055966719146322324, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6169249651350065693 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5922447472526656212, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6192660304157651854 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3288209392510803135, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6255676745734517834 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5872115146119029893, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6278633218150402164 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3418374077295732549, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6281335857272644585 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5802493294262367016, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6283814922907161779 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3415477672009087874, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6341722559742497656 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2328639908262411337, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &6370270519127621980 stripped
@@ -5050,9 +10342,34 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -6902591127359984019, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &6636613797251982914 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2615276022939388275, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &6684149507760037008 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -6588642929354689631, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6725008967846934628 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -6555368866852497579, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6729048719253092902 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2679866704165573911, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6975767389588626822 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7449998583515827529, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6976682594061567483 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1765562112928639690, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &7031129428246314171 stripped
@@ -5060,9 +10377,189 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1855826436563506058, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &7048563675408225010 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1838359152412523971, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7157516382082281964 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7276069307249680675, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7181861352727588316 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7207529202057215251, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7189205830736871033 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1988231643171901768, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7223685325327793312 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2048294771341022097, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7282446267586926502 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2108490507556255895, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7347120164006927475 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2135999683140596546, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7352405976336719913 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7036222415016472808, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7359020190317853660 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2194048404774819053, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7424890023341153981 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2258604256986165644, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7532240162041872065 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8010414737208602128, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7577983070115609229 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7964394071443302980, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7632188738770545813 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7946507528590294108, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7754432635194339846 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1427616739196886327, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7756960774467258235 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1438033666630330442, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7789160151088203283 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1461991312670763298, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7844120929986046940 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -7743582403216980755, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8002765919123413054 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1683545310132647695, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8022575515221878749 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1659373418656876780, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8089833534136170796 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 582778567968265757, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8140586815823777334 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 624736106665517319, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8301478364350199613 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 821458533145909260, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8303598010211377334 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8399529017287045241, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8308174642324259928 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8422225635263747223, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8361799287040805411 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8333424440131869422, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8402140902671586230 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 921206144918764679, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8405367786903751274 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 934342776850998619, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8461345169221176542 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 954220100589347823, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8621418340362866798 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1150600387193143135, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8682634073733354269 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -9210908977395958740, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8762151938161070188 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -9093958992830890147, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8789804244501731462 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 119634398725289911, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8885025767116636513 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 225001198613245520, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8926374771262898704 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 266403106020748577, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8984149656554900470 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 359358036481418439, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &9033277635994333272 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8859133935538200727, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
+  m_PrefabInstance: {fileID: 8670184345862876977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &9200354215068299200 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 575501773694222577, guid: dd60cfea8b65f09469b8a65bf5f9eed4, type: 3}
   m_PrefabInstance: {fileID: 8670184345862876977}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &9212139171168274650 stripped

@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using LifelikeMotion.IKFootPlacement;
 
 public class Noor : Singleton<Noor>
 {
@@ -10,7 +9,6 @@ public class Noor : Singleton<Noor>
     public Vector3 GetVelocity(){return _velocity;}
     public void SetVelocity(Vector3 value){_velocity = value;}
     [SerializeField] public Animator _noorAnimator;
-    [SerializeField] private IKFootPlacement iKFootPlacement;
     [SerializeField] private InputHandler IH;
     [Header("Movement Knobs")]
     [field: SerializeField]
